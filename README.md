@@ -1,2 +1,2 @@
 # Weight Convertor Program
-I cretaed a weight convertor in C
+I created a weight convertor in C
